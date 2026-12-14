@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 214" width="830" height="214" role="img" aria-label="Commits per week over the last 26 weeks">
+<style>
+  .num { fill: #7d889b; font: 600 26px ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  .lbl { fill: #7d889b; font: 400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }
+  .txt { fill: #7d889b; font: 400 12px ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  .bar { fill: #5b7cfa; }
+  .base { stroke: #7d889b; stroke-opacity: .35; }
+</style>
+<text class="num" x="20" y="38">0</text>
+<text class="lbl" x="20" y="58">COMMITS / 26 WEEKS</text>
+<text class="num" x="270" y="38">0</text>
+<text class="lbl" x="270" y="58">ACTIVE PROJECTS / 30 DAYS</text>
+<text class="num" x="540" y="38">0</text>
+<text class="lbl" x="540" y="58">BUSIEST WEEK</text>
+<rect class="bar" x="25.2" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="25.2" y="192">JUN</text>
+<rect class="bar" x="55.6" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="86.0" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="86.0" y="192">JUL</text>
+<rect class="bar" x="116.3" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="146.7" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="177.1" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="207.5" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="207.5" y="192">AUG</text>
+<rect class="bar" x="237.9" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="268.3" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="298.7" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="329.0" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="359.4" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="359.4" y="192">SEP</text>
+<rect class="bar" x="389.8" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="420.2" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="450.6" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="481.0" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="481.0" y="192">OCT</text>
+<rect class="bar" x="511.3" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="541.7" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="572.1" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="602.5" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="602.5" y="192">NOV</text>
+<rect class="bar" x="632.9" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="663.3" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="693.7" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="724.0" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<rect class="bar" x="754.4" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<text class="lbl" x="754.4" y="192">DEC</text>
+<rect class="bar" x="784.8" y="169" width="20" height="3" rx="3" opacity="0.22"/>
+<line class="base" x1="20" x2="810" y1="176" y2="176"/>
+</svg>

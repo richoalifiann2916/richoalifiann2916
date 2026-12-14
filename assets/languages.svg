@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 98" width="830" height="98" role="img" aria-label="Language mix">
+<style>
+  .num { fill: #7d889b; font: 600 26px ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  .lbl { fill: #7d889b; font: 400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }
+  .txt { fill: #7d889b; font: 400 12px ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  .bar { fill: #5b7cfa; }
+  .base { stroke: #7d889b; stroke-opacity: .35; }
+</style>
+<defs><clipPath id="r"><rect x="20" y="22" width="790" height="10" rx="5"/></clipPath></defs>
+<text class="lbl" x="20" y="14">LANGUAGES</text>
+<g clip-path="url(#r)">
+<rect x="20.0" y="22" width="768.6" height="10" fill="#5b7cfa"/>
+<rect x="788.1" y="22" width="9.0" height="10" fill="#2fbfa8"/>
+<rect x="796.6" y="22" width="8.8" height="10" fill="#8b6ff0"/>
+<rect x="804.9" y="22" width="5.6" height="10" fill="#d96bd6"/>
+</g>
+<circle cx="24" cy="56" r="4" fill="#5b7cfa"/>
+<text class="txt" x="34" y="60">Python  <tspan class="lbl">97.2%</tspan></text>
+<circle cx="222" cy="56" r="4" fill="#2fbfa8"/>
+<text class="txt" x="232" y="60">JavaScript  <tspan class="lbl">1.1%</tspan></text>
+<circle cx="420" cy="56" r="4" fill="#8b6ff0"/>
+<text class="txt" x="430" y="60">CSS  <tspan class="lbl">1.0%</tspan></text>
+<circle cx="618" cy="56" r="4" fill="#d96bd6"/>
+<text class="txt" x="628" y="60">HTML  <tspan class="lbl">0.6%</tspan></text>
+</svg>

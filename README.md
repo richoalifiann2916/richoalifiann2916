@@ -13,6 +13,9 @@ I'm a telecommunications engineering student at Telkom University. My work sits 
 ## What I'm working on
 
 <!-- recent:start -->
+| Project | Latest change | Language | 30 days | Updated |
+| :-- | :-- | :-- | --: | --: |
+| · | Nothing public this period | · | · | · |
 <!-- recent:end -->
 
 <sub>This table and the charts below are rebuilt from my commit history every few hours.</sub>
