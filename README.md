@@ -1,52 +1,34 @@
-<h1 align="center">Hi 👋, I'm Richo Alifian</h1>
-<h3 align="center">Tech Enthusiast | ML & AI | Embedded System | Telecommunication Engineering </h3>
-
-## 🧠 About Me
-
-* 🔭 Currently working on **Machine Learning & IoT-based projects with real-world applications**
-* 🌱 Currently learning **Deep Learning, Model Optimization, and Embedded AI Systems**
-* 🤝 Open to collaboration on **AI, IoT, and impactful tech projects**
-* 💬 Ask me about **Machine Learning, IoT Systems, and Embedded Development**
-* 📫 Reach me at: **richoalifiann@gmail.com**
-* ⚡ Fun fact: **I enjoy turning complex ideas into scalable tech solutions 🚀**
-
-
-I build tech not just to work… but to scale 🚀
-
-
-## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-red?logo=instagram)](https://www.instagram.com/richoalifiann)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/richoalifiann/)
-
-
-
-## 💻 Tech Stack
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,tensorflow,pytorch,opencv,sklearn,flutter,arduino,nodejs,git,github,linux,figma" />
+<p align="center">
+  <img src="assets/hero.svg" alt="Richo Alifian Nokie" width="100%">
 </p>
 
+I'm a telecommunications engineering student at Telkom University. My work sits where machine learning, embedded systems and UAV hardware meet real networks and real constraints: models that have to run on small devices, radios that have to stay up, boards that have to fly.
 
-
-## 📊 GitHub Stats
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=richoalifiann2916&theme=tokyonight)
-
-
-
-## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com?user=richoalifiann2916&theme=tokyonight&hide_border=true)
-
-
-## 🧠 Top Languages
-
-![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=richoalifiann2916&theme=tokyonight)
-
-
-## 🏆 GitHub Trophies
-
-  <img src="https://github-profile-trophy.vercel.app/?username=richoalifiann2916&theme=tokyonight&no-frame=true&row=1&column=6"/>
+<p>
+  <a href="https://www.linkedin.com/in/richoalifiann/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/richoalifiann">Instagram</a> &nbsp;·&nbsp;
+  <a href="mailto:richoalifiann@gmail.com">richoalifiann@gmail.com</a>
 </p>
 
-##  📈 Contribution Activity
+## What I'm working on
 
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=richoalifiann2916&theme=react-dark)
+<!-- recent:start -->
+<!-- recent:end -->
 
-![Typing](https://readme-typing-svg.herokuapp.com?color=F70000&lines=Machine+Learning;Embedded+System;Entrepreneur)
+<sub>This table and the charts below are rebuilt from my commit history every few hours.</sub>
+
+## Focus
+
+- **Research at APTRG** on UAV systems and PCB design, from flight controller builds to fixed-wing and racing airframes.
+- **Applied AI**: model training, evaluation and deployment, currently as an AI engineer apprentice at Telkom Indonesia.
+- **5G networks** for my final project, around network slicing and dynamic routing.
+
+## Activity
+
+<img src="assets/pulse.svg" alt="Commits per week over the last 26 weeks" width="100%">
+
+<img src="assets/languages.svg" alt="Language mix across my repositories" width="100%">
+
+## Tools
+
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,js,pytorch,tensorflow,opencv,sklearn,docker,linux,git,arduino,flutter,php,laravel" alt="Tools I use" />
